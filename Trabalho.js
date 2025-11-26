@@ -5,7 +5,7 @@ function processar(doc){
         let seen = new Set(); 
 
         noticia.forEach(element => {
-            let uniqueKey = element.querySelector(".feed-post-body-title")?.innerText || element.innerHTML; // Usa o título ou conteúdo como chave única
+            let uniqueKey = element.querySelector(".feed-post-body-title")?.innerText || element.innerHTML;
             if (!seen.has(uniqueKey)) { 
                 seen.add(uniqueKey);
                 let li = document.createElement("li");
